@@ -1,0 +1,11 @@
+{
+  "name": "InterviewPro.ai",
+  "description": "AI-powered mock interview platform featuring real-time webcam face-tracking, spoken transcription, audible questions, and professional analytics dashboards.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
