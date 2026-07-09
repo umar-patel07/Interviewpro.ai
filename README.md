@@ -1,20 +1,102 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🎯 InterviewPro.ai
 
-# Run and deploy your AI Studio app
+An AI-powered mock interview platform that helps users prepare for technical and professional interviews through intelligent question generation, real-time evaluation, and detailed performance analytics.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/a9670060-edda-4bc0-9517-5d032d84ba3f
+## 🚀 Features
 
-## Run Locally
+- 🤖 AI-generated interview questions
+- 🎤 Real-time speech recognition
+- 📹 Webcam-based interview integrity monitoring
+- 📊 Performance analytics dashboard
+- 📈 Confidence and accuracy scoring
+- 📝 Detailed interview feedback
+- 💾 Interview session history
+- 🎯 Multiple interview domains and difficulty levels
+- 📄 Resume-based personalized interviews
+- ⚡ Fast and responsive user interface
 
-**Prerequisites:**  Node.js
+---
 
+## 🛠️ Technologies Used
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- React
+- TypeScript
+- Vite
+- Express.js
+- Google Gemini API
+- Tailwind CSS
+- Node.js
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+ ├── components/
+ ├── data/
+ ├── App.tsx
+ ├── main.tsx
+ ├── types.ts
+ └── index.css
+
+server.ts
+package.json
+vite.config.ts
+```
+
+---
+
+## 📦 Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/InterviewPro-AI.git
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Create a `.env.local` file
+
+```env
+GEMINI_API_KEY=YOUR_API_KEY
+```
+
+Start the development server
+
+```bash
+npm run dev
+```
+
+---
+
+## 🎯 Future Improvements
+
+- Resume PDF upload
+- AI voice interviewer
+- More interview categories
+- Leaderboards
+- Multi-language support
+- Cloud database integration
+- Authentication system
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Umar Patel**
+
+If you found this project useful, consider giving it a ⭐ on GitHub.
